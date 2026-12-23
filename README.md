@@ -51,4 +51,14 @@ Technologies Used
 
 Author
 
-Student Project
+## Author
+HasiniVutukuru
+
+## Test Coverage
+The project includes 12 unit tests covering:
+- Normal inputs
+- Empty inputs
+- Extra spaces
+- Decimal values
+- Invalid input types
+- Even and odd numbers
